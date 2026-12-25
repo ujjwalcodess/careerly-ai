@@ -1,4 +1,4 @@
-# CareerMate AI
+# Careerly AI
 An AI-powered career development platform for students and graduates.
 
 ## Tech Stack
